@@ -1,0 +1,5 @@
+D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/CMakeFiles/ulp_ulp_iot.dir
+D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/CMakeFiles/ld_script.dir
+D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/CMakeFiles/build.dir
+D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/CMakeFiles/edit_cache.dir
+D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/CMakeFiles/rebuild_cache.dir

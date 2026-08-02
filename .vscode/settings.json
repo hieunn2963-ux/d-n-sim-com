@@ -1,0 +1,37 @@
+{
+  "idf.espIdfPath": "D:\\.espressif\\v6.0.2\\esp-idf",
+  "idf.toolsPath": "D:\\Espressif",
+  "idf.pythonBinPath": "D:\\Espressif\\tools\\python\\v6.0.2\\venv\\Scripts\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-lpcore-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "D:\\Espressif\\tools\\openocd-esp32\\v0.12.0-esp32-20260304\\openocd-esp32\\share\\openocd\\scripts",
+    "IDF_CCACHE_ENABLE": "1",
+    "ESP_ROM_ELF_DIR": "D:\\Espressif\\tools\\esp-rom-elfs\\",
+    "IDF_TARGET": "esp32c6",
+    "PYTHON": "D:\\Espressif\\tools\\python\\v6.0.2\\venv\\Scripts\\python.exe",
+    "PYTHON_BIN_PATH": "D:\\Espressif\\tools\\python\\v6.0.2\\venv\\Scripts\\python.exe",
+    "IDF_CMAKE_PATH": "D:\\Espressif\\tools\\cmake\\4.0.3\\bin\\cmake.exe",
+    "IDF_NINJA_PATH": "D:\\Espressif\\tools\\ninja\\1.12.1\\ninja.exe",
+    "PATH": "D:\\Espressif\\tools\\python;D:\\Espressif\\tools\\python\\v6.0.2\\venv\\Scripts;D:\\Espressif\\tools\\cmake\\4.0.3\\bin;D:\\Espressif\\tools\\ninja\\1.12.1;${env:PATH}",
+    "OPENOCD_USB_ADAPTER_LOCATION": "1-2"
+  },
+  "clangd.path": "D:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=d:\\esp\\simcom\\build"
+  ],
+  "idf.flashType": "UART",
+  "files.associations": {
+    "stdbool.h": "c",
+    "lcd_display.h": "c",
+    "esp_http_client.h": "c",
+    "*.inc": "c"
+  },
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "idf.portWin": "COM3",
+  "idf.monitorPort": "COM3",
+  "idf.currentSetup": "D:\\esp\\v6.0.2\\esp-idf"
+}

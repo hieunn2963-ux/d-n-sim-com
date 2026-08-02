@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/esp/simcom/build/esp-idf/ulp_iot/ulp_ulp_iot/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

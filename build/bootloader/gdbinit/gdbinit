@@ -1,0 +1,2 @@
+source D:/esp/simcom/build/bootloader/gdbinit/symbols
+source D:/esp/simcom/build/bootloader/gdbinit/connect
