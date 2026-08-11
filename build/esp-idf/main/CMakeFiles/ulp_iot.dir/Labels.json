@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/CMakeFiles/ulp_iot"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/CMakeFiles/ulp_iot.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/CMakeFiles/ulp_iot-complete.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-build.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-configure.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-download.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-install.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-mkdir.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-patch.rule"
+		},
+		{
+			"file" : "D:/esp/simcom/build/esp-idf/main/ulp_iot-prefix/src/ulp_iot-stamp/ulp_iot-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ulp_iot"
+		],
+		"name" : "ulp_iot"
+	}
+}

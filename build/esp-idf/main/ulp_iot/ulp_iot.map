@@ -1,0 +1,1155 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+                              CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj (__ashrdi3)
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+                              CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj (__udivdi3)
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+                              CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj (__umoddi3)
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+                              C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o) (__clz_tab)
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+                              CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj (memset)
+C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+                              CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj (strlen)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .text.lp_core_uart_wakeup_setup
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .text.lp_core_uart_clear_buf
+                0x00000000       0x86 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_info    0x00000000     0x1814 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_abbrev  0x00000000      0x305 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_loclists
+                0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_rnglists
+                0x00000000       0x1a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_line    0x00000000      0x24b CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_str     0x00000000      0xf77 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_line_str
+                0x00000000      0x3af CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .debug_frame   0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .rodata.uart_wakeup_setup.str1.4
+                0x00000000       0xfc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .text.uart_wakeup_setup
+                0x00000000      0x300 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .text.uart_wakeup_clear
+                0x00000000       0x9c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .rodata.__FUNCTION__.0
+                0x00000000       0x12 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_info    0x00000000     0x238b CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_abbrev  0x00000000      0x483 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_loclists
+                0x00000000      0x497 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_aranges
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_rnglists
+                0x00000000       0x75 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_line    0x00000000      0x9b9 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_str     0x00000000     0x1e5f CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_line_str
+                0x00000000      0x582 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .debug_frame   0x00000000       0x68 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .text.ulp_lp_core_lp_timer_set_wakeup_time
+                0x00000000       0x82 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .text.ulp_lp_core_lp_timer_disable
+                0x00000000       0x1e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .text.ulp_lp_core_lp_timer_calculate_sleep_ticks
+                0x00000000       0x24 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_get_wakeup_cause
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_delay_us
+                0x00000000       0x16 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_delay_cycles
+                0x00000000       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_lp_uart_reset_wakeup_en
+                0x00000000       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.unlikely.abort
+                0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_sw_intr_to_hp_trigger
+                0x00000000       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_sw_intr_from_hp_enable
+                0x00000000       0x1a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_sw_intr_from_hp_clear
+                0x00000000       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_lp_timer_intr_enable
+                0x00000000       0x16 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_lp_timer_intr_clear
+                0x00000000       0x14 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text.ulp_lp_core_wait_for_intr
+                0x00000000        0x6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text.uart_hal_txfifo_rst
+                0x00000000       0x42 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text.uart_hal_rxfifo_rst
+                0x00000000       0x42 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text.uart_hal_tx_break
+                0x00000000       0x50 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text.uart_hal_write_txfifo
+                0x00000000       0x5a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text.uart_hal_read_rxfifo
+                0x00000000       0x58 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_info    0x00000000     0x1ac6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_abbrev  0x00000000      0x351 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_loclists
+                0x00000000      0x21c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_aranges
+                0x00000000       0x40 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_rnglists
+                0x00000000       0x9d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_line    0x00000000      0x635 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_str     0x00000000      0xe8a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_line_str
+                0x00000000      0x292 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .debug_frame   0x00000000       0x80 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_sclk
+                0x00000000       0x56 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_baudrate
+                0x00000000       0x5e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_stop_bits
+                0x00000000       0x26 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_stop_bits
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_data_bit_num
+                0x00000000       0x24 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_data_bit_num
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_parity
+                0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_parity
+                0x00000000       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_hw_flow_ctrl
+                0x00000000       0x90 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_hw_flow_ctrl
+                0x00000000       0x1c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_sw_flow_ctrl
+                0x00000000       0xb6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_at_cmd_char
+                0x00000000       0x66 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_tx_idle_num
+                0x00000000       0x2e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_dtr
+                0x00000000       0x16 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_rxfifo_full_thr
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_txfifo_empty_thr
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_wakeup_edge_thrd
+                0x00000000       0x14 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_wakeup_edge_thrd
+                0x00000000        0xe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_mode
+                0x00000000      0x180 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_is_hw_rts_en
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_inverse_signal
+                0x00000000       0xba CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_loop_back
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_init
+                0x00000000       0xd2 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_symb_len
+                0x00000000       0x34 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_set_rx_timeout
+                0x00000000       0x5c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text.uart_hal_get_max_rx_timeout_thrd
+                0x00000000       0x1e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_info    0x00000000     0x5f5c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_abbrev  0x00000000      0x496 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_loclists
+                0x00000000      0xa00 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_aranges
+                0x00000000       0xe8 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_rnglists
+                0x00000000      0x23d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_line    0x00000000     0x1a56 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_str     0x00000000     0x36fa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_line_str
+                0x00000000      0x305 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .debug_frame   0x00000000      0x214 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text.lp_core_uart_check_timeout
+                0x00000000       0x4e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text.lp_core_uart_tx_chars
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text.lp_core_uart_tx_flush
+                0x00000000       0x88 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text.lp_core_uart_write_bytes
+                0x00000000       0xe8 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text.lp_core_uart_read_bytes
+                0x00000000      0x11a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .sdata.hal     0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_info    0x00000000     0x4e18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_abbrev  0x00000000      0x490 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_loclists
+                0x00000000      0x60c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_aranges
+                0x00000000       0x40 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_rnglists
+                0x00000000       0xe0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_line    0x00000000      0xa92 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_str     0x00000000     0x2f6b CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_line_str
+                0x00000000      0x439 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .debug_frame   0x00000000       0xe4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_core_cvt
+                0x00000000       0xba CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_uart_send_char
+                0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .rodata.lp_core_printf.str1.4
+                0x00000000       0x39 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_core_printf
+                0x00000000      0x4c6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .rodata.lp_core_printf
+                0x00000000       0x48 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_core_print_str
+                0x00000000       0x22 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_core_print_hex
+                0x00000000       0x3c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text.lp_core_print_dec_two_digits
+                0x00000000       0x3e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_info    0x00000000      0x672 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_abbrev  0x00000000      0x2f1 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_loclists
+                0x00000000      0xb29 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_aranges
+                0x00000000       0x48 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_rnglists
+                0x00000000       0x4f CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_line    0x00000000      0xbb5 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_str     0x00000000      0x317 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_line_str
+                0x00000000      0x1fe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .debug_frame   0x00000000      0x13c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_info    0x00000000       0x71 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_abbrev  0x00000000       0x2c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_aranges
+                0x00000000       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_line    0x00000000       0x44 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_str     0x00000000      0x15f CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .debug_line_str
+                0x00000000       0xc1 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+ .text.ulp_lp_core_intr_enable
+                0x00000000        0xe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+ .text.ulp_lp_core_intr_disable
+                0x00000000        0xe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_wait_for_interrupt
+                0x00000000       0x60 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_format_cmd.constprop.0
+                0x00000000       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_config_device_addr.constprop.0
+                0x00000000       0x32 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_master_set_ack_check_en
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_master_read_from_device
+                0x00000000      0x172 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_master_write_to_device
+                0x00000000      0x170 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text.lp_core_i2c_master_write_read_device
+                0x00000000      0x292 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .sdata.s_ack_check_en
+                0x00000000        0x1 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .sdata.dev     0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_info    0x00000000     0x2ac4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_abbrev  0x00000000      0x4ea CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_loclists
+                0x00000000      0xf43 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_aranges
+                0x00000000       0x50 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_rnglists
+                0x00000000      0x173 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_line    0x00000000     0x12ba CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_str     0x00000000     0x1cc3 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_line_str
+                0x00000000      0x417 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .debug_frame   0x00000000      0x184 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .debug_line    0x00000000       0x44 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .debug_str     0x00000000       0xcf CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .debug_line_str
+                0x00000000       0xbd CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_type_mismatch
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_type_mismatch_v1
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_add_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_sub_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_mul_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_negate_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_divrem_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.__ubsan_handle_shift_out_of_bounds
+                0x00000000       0x16 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_out_of_bounds
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_missing_return
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_vla_bound_not_positive
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_load_invalid_value
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_nonnull_arg
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_nonnull_return
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_builtin_unreachable
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_pointer_overflow
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text.unlikely.__ubsan_handle_invalid_builtin
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_info    0x00000000      0x98a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_abbrev  0x00000000      0x207 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_loclists
+                0x00000000      0x239 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_aranges
+                0x00000000       0xa0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_rnglists
+                0x00000000       0xa3 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_line    0x00000000      0x296 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_str     0x00000000      0x5c0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_line_str
+                0x00000000      0x220 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .debug_frame   0x00000000      0x1ac CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.ulp_lp_core_mailbox_intr_handler
+                0x00000000       0xfe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_init
+                0x00000000       0x7a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_deinit
+                0x00000000       0x36 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_send
+                0x00000000       0xba CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_send_async
+                0x00000000       0x3a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_receive
+                0x00000000       0xc8 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_receive_async
+                0x00000000       0x48 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text.lp_core_mailbox_receive_async_cancel
+                0x00000000       0x52 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .sbss.s_isr_arg
+                0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .bss.s_mailbox
+                0x00000000       0x10 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_info    0x00000000      0xb49 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_abbrev  0x00000000      0x373 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_loclists
+                0x00000000      0x5d4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_aranges
+                0x00000000       0x58 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_rnglists
+                0x00000000       0xc1 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_line    0x00000000      0xb32 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_str     0x00000000      0x586 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_line_str
+                0x00000000      0x355 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .debug_frame   0x00000000      0x190 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .riscv.attributes
+                0x00000000       0x67 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .debug_line    0x00000000       0x44 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .debug_str     0x00000000       0xcf CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .debug_line_str
+                0x00000000       0xd7 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .debug_line    0x00000000       0x44 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .debug_str     0x00000000       0xcf CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .debug_line_str
+                0x00000000       0xd7 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .text.ulp_lp_core_spinlock_init
+                0x00000000        0xc CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .text.ulp_lp_core_enter_critical
+                0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .text.ulp_lp_core_exit_critical
+                0x00000000       0x10 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_info    0x00000000      0x28d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_abbrev  0x00000000      0x1cf CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_loclists
+                0x00000000       0xa2 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_aranges
+                0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_rnglists
+                0x00000000       0x1f CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_line    0x00000000      0x22d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_str     0x00000000      0x2e6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_line_str
+                0x00000000      0x1b1 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .debug_frame   0x00000000       0x4c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+ .text          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .data          0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.ulp_lp_core_sw_intr_handler
+                0x00000000        0xe CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_get_context
+                0x00000000       0x42 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_intr_raw
+                0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_intr_status
+                0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_set_intr_handler
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_intr_enable
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_intr_disable
+                0x00000000        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_intr_clear
+                0x00000000       0x42 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_set_message
+                0x00000000       0x46 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text.lp_core_mailbox_impl_get_message
+                0x00000000        0x8 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .sbss.s_intr_handler
+                0x00000000        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .bss.g_lp_core_mailbox_impl_sw_ctx
+                0x00000000       0x58 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_info    0x00000000      0x572 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_abbrev  0x00000000      0x2b3 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_loclists
+                0x00000000      0x203 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_aranges
+                0x00000000       0x68 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_rnglists
+                0x00000000       0x49 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_line    0x00000000      0x33e CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_str     0x00000000      0x4d7 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_line_str
+                0x00000000      0x32c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .comment       0x00000000       0x30 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .debug_frame   0x00000000       0xe0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+ .text          0x00000000       0x2c C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_info    0x00000000      0x1bf C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_abbrev  0x00000000      0x114 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_loclists
+                0x00000000       0x9b C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_rnglists
+                0x00000000       0x13 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_line    0x00000000       0xef C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_str     0x00000000      0x229 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_line_str
+                0x00000000      0x127 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .comment       0x00000000       0x30 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .debug_frame   0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .riscv.attributes
+                0x00000000       0x63 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_ashrdi3.o)
+ .text          0x00000000      0x30a C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_info    0x00000000      0x850 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x00000000      0x1ad C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_loclists
+                0x00000000      0xb90 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_rnglists
+                0x00000000       0x9c C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_line    0x00000000      0xb27 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_str     0x00000000      0x29f C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .debug_line_str
+                0x00000000      0x127 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .comment       0x00000000       0x30 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .eh_frame      0x00000000       0x28 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .riscv.attributes
+                0x00000000       0x63 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_udivdi3.o)
+ .text          0x00000000      0x352 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_info    0x00000000      0x8ba C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x00000000      0x1d9 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_loclists
+                0x00000000      0x859 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_rnglists
+                0x00000000       0x70 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_line    0x00000000      0xb45 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_str     0x00000000      0x29f C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .debug_line_str
+                0x00000000      0x127 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .comment       0x00000000       0x30 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .eh_frame      0x00000000       0x28 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .riscv.attributes
+                0x00000000       0x63 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_umoddi3.o)
+ .text          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .rodata        0x00000000      0x100 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_info    0x00000000       0xf2 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_abbrev  0x00000000       0x76 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_aranges
+                0x00000000       0x18 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_line    0x00000000       0x49 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_str     0x00000000      0x1ec C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .debug_line_str
+                0x00000000      0x127 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .comment       0x00000000       0x30 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .note.GNU-stack
+                0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .riscv.attributes
+                0x00000000       0x63 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a(_clz.o)
+ .text          0x00000000      0x188 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_line    0x00000000      0x2bb C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_line_str
+                0x00000000       0xe6 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_info    0x00000000       0x33 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_abbrev  0x00000000       0x28 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .debug_str     0x00000000       0xf9 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .riscv.attributes
+                0x00000000       0x61 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .data          0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .text.strlen   0x00000000       0x64 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_info    0x00000000      0x211 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_abbrev  0x00000000      0x121 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_loclists
+                0x00000000       0xfa C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_aranges
+                0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_rnglists
+                0x00000000       0x1f C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_line    0x00000000      0x215 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_str     0x00000000      0x1bc C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_line_str
+                0x00000000      0x2ea C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .comment       0x00000000       0x30 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .note.GNU-stack
+                0x00000000        0x0 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .debug_frame   0x00000000       0x20 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+ .riscv.attributes
+                0x00000000       0x63 C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a(libc_a-strlen.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+vector_table     0x50000000         0x00000080         xr
+ram              0x50000080         0x00000f70         xrw
+shared_mem_ram   0x50000ff0         0x00000010         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD D:/.espressif/v6.0.2/esp-idf/components/soc/esp32c6/ld/esp32c6.peripherals.ld
+                0x60000000                        PROVIDE (UART0 = 0x60000000)
+                0x60001000                        PROVIDE (UART1 = 0x60001000)
+                [!provide]                        PROVIDE (SPIMEM0 = 0x60002000)
+                [!provide]                        PROVIDE (SPIMEM1 = 0x60003000)
+                [!provide]                        PROVIDE (I2C0 = 0x60004000)
+                [!provide]                        PROVIDE (UHCI0 = 0x60005000)
+                [!provide]                        PROVIDE (RMT = 0x60006000)
+                [!provide]                        PROVIDE (RMTMEM = 0x60006400)
+                [!provide]                        PROVIDE (LEDC = 0x60007000)
+                [!provide]                        PROVIDE (TIMERG0 = 0x60008000)
+                [!provide]                        PROVIDE (TIMERG1 = 0x60009000)
+                [!provide]                        PROVIDE (SYSTIMER = 0x6000a000)
+                [!provide]                        PROVIDE (TWAI0 = 0x6000b000)
+                [!provide]                        PROVIDE (I2S0 = 0x6000c000)
+                [!provide]                        PROVIDE (TWAI1 = 0x6000d000)
+                [!provide]                        PROVIDE (APB_SARADC = 0x6000e000)
+                [!provide]                        PROVIDE (USB_SERIAL_JTAG = 0x6000f000)
+                [!provide]                        PROVIDE (INTMTX = 0x60010000)
+                [!provide]                        PROVIDE (ATOMIC_LOCKER = 0x60011000)
+                [!provide]                        PROVIDE (PCNT = 0x60012000)
+                [!provide]                        PROVIDE (SOC_ETM = 0x60013000)
+                [!provide]                        PROVIDE (MCPWM0 = 0x60014000)
+                [!provide]                        PROVIDE (PARL_IO = 0x60015000)
+                [!provide]                        PROVIDE (HINF = 0x60016000)
+                [!provide]                        PROVIDE (SLC = 0x60017000)
+                [!provide]                        PROVIDE (HOST = 0x60018000)
+                [!provide]                        PROVIDE (PVT_MONITOR = 0x60019000)
+                [!provide]                        PROVIDE (GDMA = 0x60080000)
+                [!provide]                        PROVIDE (GPSPI2 = 0x60081000)
+                [!provide]                        PROVIDE (AES = 0x60088000)
+                [!provide]                        PROVIDE (SHA = 0x60089000)
+                [!provide]                        PROVIDE (RSA = 0x6008a000)
+                [!provide]                        PROVIDE (ECC = 0x6008b000)
+                [!provide]                        PROVIDE (DS = 0x6008c000)
+                [!provide]                        PROVIDE (HMAC = 0x6008d000)
+                [!provide]                        PROVIDE (IO_MUX = 0x60090000)
+                [!provide]                        PROVIDE (GPIO = 0x60091000)
+                [!provide]                        PROVIDE (GPIO_EXT = 0x60091f00)
+                [!provide]                        PROVIDE (SDM = 0x60091f00)
+                [!provide]                        PROVIDE (GLITCH_FILTER = 0x60091f30)
+                [!provide]                        PROVIDE (GPIO_ETM = 0x60091f60)
+                [!provide]                        PROVIDE (MEM_MONITOR = 0x60092000)
+                [!provide]                        PROVIDE (PAU = 0x60093000)
+                [!provide]                        PROVIDE (HP_SYSTEM = 0x60095000)
+                0x60096000                        PROVIDE (PCR = 0x60096000)
+                [!provide]                        PROVIDE (TEE = 0x60098000)
+                [!provide]                        PROVIDE (HP_APM = 0x60099000)
+                [!provide]                        PROVIDE (IEEE802154 = 0x600a3000)
+                [!provide]                        PROVIDE (MODEM_SYSCON = 0x600a9800)
+                [!provide]                        PROVIDE (MODEM_LPCON = 0x600af000)
+                0x600b0000                        PROVIDE (PMU = 0x600b0000)
+                0x600b0400                        PROVIDE (LP_CLKRST = 0x600b0400)
+                [!provide]                        PROVIDE (EFUSE = 0x600b0800)
+                0x600b0c00                        PROVIDE (LP_TIMER = 0x600b0c00)
+                0x600b1000                        PROVIDE (LP_AON = 0x600b1000)
+                0x600b1400                        PROVIDE (LP_UART = 0x600b1400)
+                0x600b1800                        PROVIDE (LP_I2C = 0x600b1800)
+                [!provide]                        PROVIDE (LP_WDT = 0x600b1c00)
+                0x600b2000                        PROVIDE (LP_IO = 0x600b2000)
+                [!provide]                        PROVIDE (LP_I2C_ANA_MST = 0x600b2400)
+                0x600b2800                        PROVIDE (LPPERI = 0x600b2800)
+                [!provide]                        PROVIDE (LP_ANA_PERI = 0x600b2c00)
+                [!provide]                        PROVIDE (LP_APM = 0x600b3800)
+                [!provide]                        PROVIDE (OTP_DEBUG = 0x600b3c00)
+LOAD CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_uart_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_driver_uart/src/uart_wakeup.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal_iram.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/esp_hal_uart/uart_hal.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_uart.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_print.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_panic.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_i2c.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_spi.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_ubsan.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_mailbox.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_adc_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_vad_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_critical_section_shared.c.obj
+LOAD CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/lp_core_mailbox_impl_sw.c.obj
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libg_nano.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libc_nano.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a
+START GROUP
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libc_nano.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libnosys.a
+END GROUP
+START GROUP
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libgcc.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libc_nano.a
+LOAD C:/Users/admin/.espressif/tools/riscv32-esp-elf/esp-15.2.0_20251204/riscv32-esp-elf/bin/../lib/gcc/riscv32-esp-elf/15.2.0/../../../../riscv32-esp-elf/lib/rv32imac_zicsr_zifencei_zaamo_zalrsc/ilp32\libnosys.a
+END GROUP
+
+.vector.text    0x50000000       0x80
+                0x50000000                        __mtvec_base = .
+ *(.init.vector .init.vector.*)
+ .init.vector   0x50000000       0x80 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+                0x50000000                _vector_table
+                0x50000080                        . = ORIGIN (ram)
+
+.text           0x50000080      0x426
+ *(.text.vectors)
+ .text.vectors  0x50000080       0x1a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+                0x50000080                reset_vector
+ *(.text)
+ *(.text*)
+ .text.startup.main
+                0x5000009a       0xe8 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x5000009a                main
+ .text.wake_up_main_processor
+                0x50000182        0x2 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+                0x50000182                wake_up_main_processor
+ .text.handlers
+                0x50000184       0xfa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+                0x50000184                _panic_handler
+                0x500001f4                _interrupt_handler
+ .text.ulp_lp_core_memory_shared_cfg_get
+                0x5000027e        0xa CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+                0x5000027e                ulp_lp_core_memory_shared_cfg_get
+ .text.ulp_lp_core_lp_timer_get_cycle_count
+                0x50000288       0x26 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+                0x50000288                ulp_lp_core_lp_timer_get_cycle_count
+ .text.ulp_lp_core_lp_timer_set_wakeup_ticks
+                0x500002ae       0x52 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+                0x500002ae                ulp_lp_core_lp_timer_set_wakeup_ticks
+ .text.lp_core_startup
+                0x50000300       0x1a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+                0x50000300                lp_core_startup
+ .text.ulp_lp_core_update_wakeup_cause
+                0x5000031a       0xe4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                0x5000031a                ulp_lp_core_update_wakeup_cause
+ .text.ulp_lp_core_wakeup_main_processor
+                0x500003fe       0x14 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                0x500003fe                ulp_lp_core_wakeup_main_processor
+ .text.ulp_lp_core_halt
+                0x50000412       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                0x50000412                ulp_lp_core_halt
+ .text.ulp_lp_core_stop_lp_core
+                0x5000042a       0x1c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                0x5000042a                ulp_lp_core_stop_lp_core
+ .text.ulp_lp_core_abort
+                0x50000446        0x8 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                0x50000446                ulp_lp_core_abort
+ .text.ulp_lp_core_default_intr_handler
+                0x5000044e        0x6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                0x5000044e                ulp_lp_core_efuse_intr_handler
+                0x5000044e                ulp_lp_core_lp_touch_intr_handler
+                0x5000044e                ulp_lp_core_lp_adc_intr_handler
+                0x5000044e                ulp_lp_core_lp_ana_peri_intr_handler
+                0x5000044e                ulp_lp_core_trng_intr_handler
+                0x5000044e                ulp_lp_core_lp_uart_intr_handler
+                0x5000044e                ulp_lp_core_lp_spi_intr_handler
+                0x5000044e                ulp_lp_core_lp_io_intr_handler
+                0x5000044e                ulp_lp_core_lp_wdt_intr_handler
+                0x5000044e                ulp_lp_core_mailbox_intr_handler
+                0x5000044e                ulp_lp_core_lp_sysreg_intr_handler
+                0x5000044e                ulp_lp_core_tsens_intr_handler
+                0x5000044e                ulp_lp_core_lp_rtc_intr_handler
+                0x5000044e                ulp_lp_core_lp_timer_intr_handler
+                0x5000044e                ulp_lp_core_lp_pmu_intr_handler
+                0x5000044e                ulp_lp_core_lp_i2c_intr_handler
+ .text.ulp_lp_core_panic_handler
+                0x50000454        0x6 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                0x50000454                ulp_lp_core_panic_handler
+ .text.ulp_lp_core_intr_handler
+                0x5000045a       0x4c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                0x5000045a                ulp_lp_core_intr_handler
+
+.rodata         0x500004a8       0x18
+ *(.rodata)
+ *(.rodata*)
+ .rodata.s_intr_handlers
+                0x500004a8       0x18 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.rela.dyn       0x500004c0        0x0
+ .rela.text.startup.main
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.vectors
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_lp_timer_get_cycle_count
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_lp_timer_set_wakeup_ticks
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_update_wakeup_cause
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_halt
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_stop_lp_core
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.text.ulp_lp_core_intr_handler
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .rela.rodata.s_intr_handlers
+                0x500004c0        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+
+.data           0x500004c0        0xc
+ *(.data)
+ *(.data*)
+ *(.sdata)
+ *(.sdata*)
+ .sdata.timer_target_sec
+                0x500004c0        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004c0                timer_target_sec
+ .sdata.io_number
+                0x500004c4        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004c4                io_number
+ .sdata.debounce_max
+                0x500004c8        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004c8                debounce_max
+
+.bss            0x500004cc       0x20
+ *(.bss)
+ *(.bss*)
+ *(.sbss)
+ *(.sbss*)
+ .sbss.timer_ticks_20ms
+                0x500004cc        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004cc                timer_ticks_20ms
+ .sbss.s_initialized
+                0x500004d0        0x1 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ *fill*         0x500004d1        0x3 
+ .sbss.prev_level
+                0x500004d4        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004d4                prev_level
+ .sbss.edge_count_to_wake_up
+                0x500004d8        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004d8                edge_count_to_wake_up
+ .sbss.wake_up_counter
+                0x500004dc        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004dc                wake_up_counter
+ .sbss.edge_count
+                0x500004e0        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004e0                edge_count
+ .sbss.debounce_counter
+                0x500004e4        0x4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                0x500004e4                debounce_counter
+ .sbss.lp_wakeup_cause
+                0x500004e8        0x4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                [!provide]                        PROVIDE (end = .)
+                0x50000ff0                        __stack_top = (ORIGIN (ram) + LENGTH (ram))
+                0x50000ff0                        . = ORIGIN (shared_mem_ram)
+
+.shared_mem     0x50000ff0       0x10
+ *(.shared_mem)
+ .shared_mem    0x50000ff0       0x10 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+OUTPUT(ulp_iot.elf elf32-littleriscv)
+
+.debug_info     0x00000000     0x794c
+ .debug_info    0x00000000      0x984 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_info    0x00000984       0xa4 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_info    0x00000a28       0x24 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .debug_info    0x00000a4c       0x25 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .debug_info    0x00000a71       0x33 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .debug_info    0x00000aa4       0xf2 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_info    0x00000b96      0xb5b CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_info    0x000016f1      0x166 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_info    0x00001857     0x5861 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_info    0x000070b8      0x894 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_abbrev   0x00000000      0xef3
+ .debug_abbrev  0x00000000      0x295 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_abbrev  0x00000295       0x68 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_abbrev  0x000002fd       0x14 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .debug_abbrev  0x00000311       0x14 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .debug_abbrev  0x00000325       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .debug_abbrev  0x0000034d       0x96 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_abbrev  0x000003e3      0x30d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_abbrev  0x000006f0       0xfb CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_abbrev  0x000007eb      0x4d3 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_abbrev  0x00000cbe      0x235 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_loclists
+                0x00000000      0x443
+ .debug_loclists
+                0x00000000       0x4c CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_loclists
+                0x0000004c      0x1e3 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_loclists
+                0x0000022f       0x27 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_loclists
+                0x00000256      0x17c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_loclists
+                0x000003d2       0x71 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_aranges  0x00000000      0x1f8
+ .debug_aranges
+                0x00000000       0x20 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_aranges
+                0x00000020       0x20 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_aranges
+                0x00000040       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .debug_aranges
+                0x00000060       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .debug_aranges
+                0x00000080       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .debug_aranges
+                0x000000a0       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_aranges
+                0x000000c0       0x40 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_aranges
+                0x00000100       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_aranges
+                0x00000120       0x98 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_aranges
+                0x000001b8       0x40 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_rnglists
+                0x00000000      0x1ed
+ .debug_rnglists
+                0x00000000       0x32 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_rnglists
+                0x00000032       0x13 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_rnglists
+                0x00000045       0x13 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_rnglists
+                0x00000058       0xcb CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_rnglists
+                0x00000123       0x13 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_rnglists
+                0x00000136       0x7a CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_rnglists
+                0x000001b0       0x3d CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_line     0x00000000     0x15b1
+ .debug_line    0x00000000      0x271 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_line    0x00000271       0x5d CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_line    0x000002ce       0x68 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .debug_line    0x00000336       0xd5 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .debug_line    0x0000040b       0x56 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .debug_line    0x00000461       0x76 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_line    0x000004d7      0x51c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_line    0x000009f3       0xcf CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_line    0x00000ac2      0x88c CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_line    0x0000134e      0x263 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_str      0x00000000     0x37be
+ .debug_str     0x00000000     0x37be CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                                0x6ec (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+                                0x19d (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+                                 0x79 (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+                                 0x7a (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+                                 0x9b (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+                                0x1ee (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+                                0x592 (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+                                0x258 (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                               0x3412 (size before relaxing)
+ .debug_str     0x000037be        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                                0x655 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x912
+ .debug_line_str
+                0x00000000      0x912 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                                0x254 (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+                                 0xbb (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+                                 0x6d (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+                                 0x6e (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+                                 0x81 (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+                                0x227 (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+                                0x2d4 (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+                                0x28b (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                                0x58e (size before relaxing)
+ .debug_line_str
+                0x00000912        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                                0x2ff (size before relaxing)
+
+.comment        0x00000000       0x2f
+ .comment       0x00000000       0x2f CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+                                 0x30 (size before relaxing)
+ .comment       0x0000002f        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+                                 0x30 (size before relaxing)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .note.GNU-stack
+                0x00000000        0x0 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.riscv.attributes
+                0x00000000       0x67
+ .riscv.attributes
+                0x00000000       0x63 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .riscv.attributes
+                0x00000063       0x63 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .riscv.attributes
+                0x000000c6       0x65 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/start.S.obj
+ .riscv.attributes
+                0x0000012b       0x65 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/vector.S.obj
+ .riscv.attributes
+                0x00000190       0x61 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/port/esp32c6/vector_table.S.obj
+ .riscv.attributes
+                0x000001f1       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .riscv.attributes
+                0x00000254       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .riscv.attributes
+                0x000002b7       0x63 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .riscv.attributes
+                0x0000031a       0x67 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .riscv.attributes
+                0x00000381       0x67 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
+
+.debug_frame    0x00000000      0x2f4
+ .debug_frame   0x00000000       0x38 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/pulse_cnt.c.obj
+ .debug_frame   0x00000038       0x20 CMakeFiles/ulp_iot.dir/D_/esp/simcom/main/wake_up.c.obj
+ .debug_frame   0x00000058       0x20 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_memory_shared.c.obj
+ .debug_frame   0x00000078       0xa4 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/shared/ulp_lp_core_lp_timer_shared.c.obj
+ .debug_frame   0x0000011c       0x28 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_startup.c.obj
+ .debug_frame   0x00000144      0x120 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_utils.c.obj
+ .debug_frame   0x00000264       0x90 CMakeFiles/ulp_iot.dir/D_/.espressif/v6.0.2/esp-idf/components/ulp/lp_core/lp_core/lp_core_interrupt.c.obj
